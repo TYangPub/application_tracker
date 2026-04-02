@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/paper_test1.css">
+    <title>Paper Test 1</title>
+</head>
+
+<body>
+    <svg style="position: absolute; width: 0; height: 0;" aria-hidden="true">
+        <filter id="torn-paper-filter" x="-10%" y="-10%" width="120%" height="120%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="5" result="noise" seed="5" />
+
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="20" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </svg>
+
+    <svg width="0" height="0" style="position:absolute">
+        <defs>
+            <clipPath id="paper-clip" clipPathUnits="objectBoundingBox">
+                <path id="procedural-path" d="M 0,0 L 1,0 L 1,1 L 0,1 Z" />
+            </clipPath>
+        </defs>
+    </svg>
+
+    <div class="panel-grid">
+        <div id="panel-data" class="torn-paper">
+            <span class="stat-label">Total Applications</span>
+            <span class="stat-value">1</span>
+        </div>
+
+        <div id="panel-data" class="torn-paper">
+            <span class="stat-label">Responses Received</span>
+            <span class="stat-value">1</span>
+        </div>
+
+        <div id="panel-data" class="torn-paper">
+            <span class="stat-label">Response Rate</span>
+            <span class="stat-value">0%</span>
+        </div>
+    </div>
+
+
+
+
+    <script src="js/paper_test1.js"></script>
+</body>
+
+</html>
