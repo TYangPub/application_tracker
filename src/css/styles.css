@@ -1,8 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 :root {
-  --bg-color: #d9cbb0;
-  --bg-gradient: linear-gradient(135deg, #d9c9ab 0%, #d9cbb0 100%);
+  /* --bg-color: #ff0900; */
+  --bg-gradient: linear-gradient(135deg, #d9c9ab 0%, #ff0900 100%);
   --panel-bg: rgba(22, 27, 34, 0.6);
   --border-color: rgba(255, 255, 255, 0.1);
   --text-main: #c9d1d9;

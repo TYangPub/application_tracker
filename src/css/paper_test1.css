@@ -1,3 +1,14 @@
+:root {
+    /* --bg-color: #00000; */
+    --bg-gradient: linear-gradient(135deg, #d9cbb0 0%, #d9d4ca 100%);
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg-gradient);
+}
+
 .paper-element {
     background: #fdfaf0;
     padding: 40px;
@@ -40,7 +51,7 @@
     bottom: 0;
     background-color: #f4f1ea;
     /* background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png'); */
-    background-image: url('https://www.transparenttextures.com/patterns/lined-paper.png');
+    background-image: url('https://www.transparenttextures.com/patterns/notebook-dark.png');
     box-shadow: inset 20px 20px 50px rgba(0, 0, 0, 0.05);
     clip-path: var(--mask-id);
     filter: drop-shadow(2px 3px 2px rgba(0, 0, 0, 0.2));
@@ -67,6 +78,7 @@
     color: #8bb3f2;
     text-align: center;
     box-sizing: border-box;
+    padding: 30px;
     /* font-size: 48px; */
     /* font-weight: bold; */
 }
