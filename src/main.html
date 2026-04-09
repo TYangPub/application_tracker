@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/paper_test1.css">
+    <link rel="stylesheet" href="css/main.css">
     <title>Paper Test 1</title>
 </head>
 
@@ -25,28 +25,30 @@
         </defs>
     </svg>
 
-    <>
-        <div class="panel-grid">
-            <div id="panel-data" class="torn-paper">
-                <span class="stat-label">Total Applications</span>
-                <span class="stat-value">1</span>
+    <main>
+        <header class="app-header">
+            <h1>Paper Test 1 - App Tracker</h1>
+        </header>
+        <div class="dashboard-grid">
+            <div class="dashboard-panel torn-paper">
+                <span class="dashboard-panel-label">Total Applications</span>
+                <span class="dashboard-panel-value">1</span>
             </div>
 
-            <div id="panel-data" class="torn-paper">
-                <span class="stat-label">Responses Received</span>
-                <span class="stat-value">1</span>
+            <div class="dashboard-panel torn-paper">
+                <span class="dashboard-panel-label">Responses Received</span>
+                <span class="dashboard-panel-value">1</span>
             </div>
 
-            <div id="panel-data" class="torn-paper">
-                <span class="stat-label">Response Rate</span>
-                <span class="stat-value">0%</span>
+            <div class="dashboard-panel torn-paper">
+                <span class="dashboard-panel-label">Response Rate</span>
+                <span class="dashboard-panel-value">0%</span>
             </div>
         </div>
+    </main>
 
-
-
-
-        <script src="js/paper_test1.1.js"></script>
+    <script src="js/tornpaper.js"></script>
+    <script src="js/main.js"></script>
 </body>
 
 </html>
